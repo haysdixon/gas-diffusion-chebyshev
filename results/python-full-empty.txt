@@ -1,0 +1,3 @@
+empty baseline:   99.7014 h,  43071 passes, mass error 0.0e+00, max field error 2.9e-06 of mean
+empty improved:   99.7084 h,   2359 passes, mass error 2.5e-08, max field error 2.6e-08 of mean
+empty field difference at finish: 4.4e-07 of mean

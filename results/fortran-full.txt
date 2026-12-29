@@ -1,0 +1,33 @@
+fast empty
+  equilibrium time      99.7084 h
+  grid passes              2359
+  run time                2.532 s
+  mass error           2.45E-08
+  max field error      2.60E-08 of mean
+pounds empty
+  equilibrium time      99.7014 h
+  grid passes             43071
+  run time              174.799 s
+  mass error           4.09E-14
+  max field error      2.95E-06 of mean
+fast empty
+  equilibrium time      99.7084 h
+  grid passes              2359
+  run time                3.320 s
+  mass error           2.45E-08
+  max field error      2.60E-08 of mean
+fast wall
+  equilibrium time     581.4997 h
+  grid passes              4941
+  run time                8.044 s
+  mass error           2.43E-08
+pounds wall
+  equilibrium time     581.4954 h
+  grid passes            251206
+  run time             1005.323 s
+  mass error           4.03E-13
+fast wall
+  equilibrium time     581.4997 h
+  grid passes              4941
+  run time                8.718 s
+  mass error           2.43E-08
